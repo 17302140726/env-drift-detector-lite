@@ -71,7 +71,7 @@ python env_drift_detector.py report --root .
 
 - **[Env Drift Detector (full)](https://qiliang.gumroad.com/l/pgsxer)** — entropy scoring, baseline ratchet, `--json` everywhere ($19)
 - **[More single-purpose dev tools](https://qiliang.gumroad.com)** — cron auditors, log auditors, cert sentinels
-- **[agentechip.com](https://agentechip.com)** — the studio behind these tools
+- **[Fail2Ban Auditor](https://qiliang.gumroad.com/l/edapr)** & **[SSH Hardening Auditor](https://qiliang.gumroad.com/l/uiegnp)** — audit the host your `.env` runs on
 
 ## License
 
